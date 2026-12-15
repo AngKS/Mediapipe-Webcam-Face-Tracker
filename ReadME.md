@@ -1,38 +1,23 @@
-# Face Tracking Webcam Feed
+# Face tracking with MediaPipe
 
-This is a side project for me to learn and interact more with the mediapipe library as well as for me to learn more about openCV.
+A webcam experiment using MediaPipe and OpenCV to keep a face in frame.
 
-## Dependancies
+## Local setup
 
-- Python 3.9
-- Opencv-python
-- mediapipe
-- numpy
+Use Python 3.9 and a webcam. From the repository root, run the following in a virtual environment.
 
-## Installation Guide
-
-```python
-
-git clone https://github.com/AngKS/Mediapipe-Webcam-Face-Tracker.git
-cd Mediapipe-Webcam-Face-Tracker
-pip install -r requirements.txt
-
+```sh
+python -m pip install -r requirements.txt
+python main.py
 ```
 
-## Further Implementations (Project Roadmap)
+## Ideas to explore
 
-- Add a **Super Resolution GAN**/any **Upsampling algorithms** to enhance the webcam feed before passing the webcam capture into the mediapipe detection algorithm.
-- Implement the entire pipeline onto a Raspberry Pi Zero 2 W and convert it into a Plug & Play Smart Webcam.
-- Virtual Background using Image Segmentation(?)
+- Compare upsampling methods before detection.
+- Prototype a Raspberry Pi Zero 2 W camera.
+- Try segmentation for virtual backgrounds.
 
-## Contributions
-
-If you wish to contribute towards this project (making my life a teeny less miserable), do consider forking this repo, help me out with the implementations and submit a pull request back to the repo. (All help are appreciated! :D)
-
-
-## Credits & References
+## Credits and references
 
 1. Motivation - [Apple CenterStage](https://support.apple.com/en-sg/HT212315)
 2. Dolly Zoom Algorithm - referenced from [kailou02/Dolly-Zoom](https://github.com/kailau02/Dolly-Zoom)
-
-
